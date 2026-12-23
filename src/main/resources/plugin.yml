@@ -1,7 +1,7 @@
 name: NetherForge
 version: '1.0'
 main: rs.netherforge.NetherForge
-api-version: '26.3'
+api-version: '1.21'
 commands:
   forge:
     description: Admin komande za Forge
