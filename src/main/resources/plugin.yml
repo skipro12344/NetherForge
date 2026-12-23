@@ -1,0 +1,12 @@
+name: NetherForge
+version: '1.0'
+main: rs.netherforge.NetherForge
+api-version: '26.3'
+commands:
+  forge:
+    description: Admin komande za Forge
+    usage: /forge <setup|book|status>
+    permission: netherforge.admin
+permissions:
+  netherforge.admin:
+    default: op

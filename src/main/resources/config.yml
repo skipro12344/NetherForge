@@ -1,0 +1,5 @@
+# Koordinate Forge-a u Netheru (menjaj PRE /forge setup)
+forge:
+  x: 12000
+  z: 12000
+  protection-radius: 15
